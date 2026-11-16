@@ -109,8 +109,6 @@ The [`examples/demo_output`](examples/demo_output) folder contains one successfu
 | Denver, CO | 3,002,721 | $105,762 | $603,800 | $1,874 | 5.30% | 4.46% |
 | Minneapolis–St. Paul, MN-WI | 3,713,668 | $99,833 | $374,000 | $1,440 | 4.78% | 4.07% |
 
-![Median household income comparison from the live Census example](examples/live_output/market_comparison.png)
-
 **Verification:** The interactive live run processed 3 markets × 6 indicators, with **18/18 `OK`** quality statuses; a separate direct Census API request matched all 18 exported values; and the four required output files were present. The archive includes the full six-file export, including `run_manifest.json` and `data_dictionary.csv`. These validations confirm consistency with the accessed Census API, not independent accuracy of survey estimates. They are **not part of automated CI**.
 
 **Interpretation:** These are 2024 ACS five-year estimates (a multiyear period), **not** current 2026 observations. Housing vacancy is total vacant housing units divided by total housing units, not rental vacancy; ACS unemployment is not the BLS LAUS series. ACS sampling margins of error are not yet integrated, and the results do not establish investment attractiveness or predict market performance. Reproduce using `MODE = "live"`, `ACS_YEAR = 2024`, the CBSAs above, and your own Census API key.
