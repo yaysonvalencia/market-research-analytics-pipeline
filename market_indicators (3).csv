@@ -1,0 +1,4 @@
+cbsa,market,population,median_household_income_usd,median_owner_occupied_home_value_usd,median_monthly_gross_rent_usd,housing_vacancy_rate_pct,acs_unemployment_rate_pct
+12420,"Austin, TX",2426592.0,100431.0,465000.0,1726.0,5.1214804145974036,4.333069644105684
+19740,"Denver, CO",3002721.0,105762.0,603800.0,1874.0,5.304159564300348,4.460348305981926
+33460,"Minneapolis-St. Paul, MN-WI",3713668.0,99833.0,374000.0,1440.0,4.778728319526413,4.069737517443278

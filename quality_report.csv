@@ -1,0 +1,19 @@
+cbsa,market,indicator,quality_status
+12420,"Austin–Round Rock–San Marcos, TX",population,OK
+19740,"Denver–Aurora–Centennial, CO",population,OK
+33460,"Minneapolis–St. Paul–Bloomington, MN-WI",population,OK
+12420,"Austin–Round Rock–San Marcos, TX",median_household_income_usd,OK
+19740,"Denver–Aurora–Centennial, CO",median_household_income_usd,OK
+33460,"Minneapolis–St. Paul–Bloomington, MN-WI",median_household_income_usd,OK
+12420,"Austin–Round Rock–San Marcos, TX",median_owner_occupied_home_value_usd,OK
+19740,"Denver–Aurora–Centennial, CO",median_owner_occupied_home_value_usd,OK
+33460,"Minneapolis–St. Paul–Bloomington, MN-WI",median_owner_occupied_home_value_usd,OK
+12420,"Austin–Round Rock–San Marcos, TX",median_monthly_gross_rent_usd,OK
+19740,"Denver–Aurora–Centennial, CO",median_monthly_gross_rent_usd,OK
+33460,"Minneapolis–St. Paul–Bloomington, MN-WI",median_monthly_gross_rent_usd,OK
+12420,"Austin–Round Rock–San Marcos, TX",housing_vacancy_rate_pct,OK
+19740,"Denver–Aurora–Centennial, CO",housing_vacancy_rate_pct,OK
+33460,"Minneapolis–St. Paul–Bloomington, MN-WI",housing_vacancy_rate_pct,OK
+12420,"Austin–Round Rock–San Marcos, TX",acs_unemployment_rate_pct,OK
+19740,"Denver–Aurora–Centennial, CO",acs_unemployment_rate_pct,OK
+33460,"Minneapolis–St. Paul–Bloomington, MN-WI",acs_unemployment_rate_pct,OK

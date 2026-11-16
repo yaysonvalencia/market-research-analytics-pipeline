@@ -1,0 +1,32 @@
+{
+  "project": "market-research-analytics-pipeline",
+  "mode": "demo",
+  "sample_data_synthetic": true,
+  "source": "Synthetic demonstration records",
+  "source_url": null,
+  "acs_year": 2024,
+  "geo_level": "CBSA metro/micropolitan API geography",
+  "markets": {
+    "12420": "Austin\u2013Round Rock\u2013San Marcos, TX",
+    "19740": "Denver\u2013Aurora\u2013Centennial, CO",
+    "33460": "Minneapolis\u2013St. Paul\u2013Bloomington, MN-WI"
+  },
+  "indicators": [
+    "population",
+    "median_household_income_usd",
+    "median_owner_occupied_home_value_usd",
+    "median_monthly_gross_rent_usd",
+    "housing_vacancy_rate_pct",
+    "acs_unemployment_rate_pct"
+  ],
+  "utc_generated_at": "2026-11-16T22:06:48.985258+00:00",
+  "warnings": [
+    "The demo values are synthetic, not official estimates"
+  ],
+  "optional_bls_oews": false,
+  "oews_source_url": null,
+  "quality_status_counts": {
+    "OK": 18
+  },
+  "rows": 3
+}

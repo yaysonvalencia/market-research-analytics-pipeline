@@ -1,0 +1,7 @@
+indicator,units,source_variable,definition,data_vintage,geography
+population,people,ACS B01003_001E,Estimated population; ACS 5-year,2024,CBSA metro/micropolitan API geography
+median_household_income_usd,USD,ACS B19013_001E,Median household income,2024,CBSA metro/micropolitan API geography
+median_owner_occupied_home_value_usd,USD,ACS B25077_001E,Median owner-occupied housing-unit value,2024,CBSA metro/micropolitan API geography
+median_monthly_gross_rent_usd,USD/month,ACS B25064_001E,Median gross rent; rented units,2024,CBSA metro/micropolitan API geography
+housing_vacancy_rate_pct,percent,ACS B25002_003E / B25002_001E,Vacant / total housing units; NOT rental vacancy rate,2024,CBSA metro/micropolitan API geography
+acs_unemployment_rate_pct,percent,ACS B23025_005E / B23025_003E,Unemployed / civilian labor force; NOT BLS LAUS unemployment,2024,CBSA metro/micropolitan API geography
